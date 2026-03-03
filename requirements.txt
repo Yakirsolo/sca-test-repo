@@ -1,0 +1,9 @@
+tensorflow
+nltk
+torch
+numpy
+scikit-learn
+pattern
+scipy
+tensorboardx
+spacy
